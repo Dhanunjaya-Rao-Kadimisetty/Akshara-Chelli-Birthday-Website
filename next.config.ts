@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  distDir: ".next-yearbook",
+  //distDir: ".next-yearbook",
   outputFileTracingRoot: process.cwd(),
   typescript: {
     // Enable seamless compilation even with React 19/R3F JSX type mismatches
